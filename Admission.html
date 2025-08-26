@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Admission</title>
+</head>
+<style>
+    h2 {
+        text-align: center;
+        color: #640D5F;
+    }
+
+    h4 {
+        background-color: #EEEEEE;
+        padding: 2mm;
+    }
+
+    input[type="text"] {
+        margin-left: 90px;
+
+    }
+
+    input[type="password"] {
+        margin-left: 90px;
+    }
+
+    input[type="email"] {
+        margin-left: 90px;
+    }
+
+    input[type="file"] {
+        margin-left: 90px;
+    }
+
+    input[type="date"] {
+        margin-left: 90px;
+    }
+
+    textarea {
+        margin-left: 150px;
+    }
+
+    select {
+        margin-left: 90px;
+    }
+
+    .butt {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+</style>
+
+<body>
+    <h2>Student Information Form</h2>
+    <form action="">
+        <div>
+            <h4>Basic Information</h4>
+        </div>
+        <table cellpadding="10">
+            <tr>
+                <td><label for="first name">First Name*</label> </td>
+                <td> <input type="text"></td>
+                <td><label for="middle name">Middle Name*</label></td>
+                <td> <input type="text"></td>
+                <td><label for="last name">Last Name*</label> </td>
+                <td> <input type="text"></td>
+
+            </tr>
+
+            <tr>
+                <td><label for="email id">Email ID*</label> </td>
+                <td> <input type="email"></td>
+            </tr>
+            <tr>
+                <td><label for="phone number">Phone Number*</label></td>
+                <td> <input type="text"></td>
+            </tr>
+
+            <tr>
+                <td><label for="upload photo">Upload Photo*</label></td>
+                <td><input type="file" name="" id="" placeholder="re-enter your password"></td>
+            </tr>
+        </table>
+        <div>
+            <div>
+                <h4>Personal Details</h4>
+            </div>
+            <table cellpadding="10">
+                <tr>
+
+                    <td><label for="father name">Father Name*</label> </td>
+                    <td> <input type="text"></td>
+                    <td><label for="mother name">Contact Number*</label></td>
+                    <td> <input type="text"></td>
+                </tr>
+                <tr>
+                    <td><label for="Mother name">Mother Name*</label> </td>
+                    <td> <input type="text"></td>
+                    <td><label for="middle name">Contact Number*</label></td>
+                    <td> <input type="text"></td>
+                </tr>
+                <tr>
+                    <td><label for="Date of birth">Date of Birth*</label> </td>
+                    <td> <input type="date"></td>
+                    <td><label for="Aadhar Number">Aadhar Number*</label></td>
+                    <td> <input type="text"></td>
+                </tr>
+            </table>
+        </div>
+        <div>
+            <h4>Address</h4>
+        </div>
+        <table>
+            <tr>
+                <td><label for="address1">Address1*</label></td>
+                <td><textarea rows="1" cols="140" placeholder="Enter your message
+here..."></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="address3">Address2*</label></td>
+                <td><textarea rows="1" cols="140" placeholder="Enter your message
+here..."></textarea></td>
+            </tr>
+        </table>
+        <table class="butt">
+            <tr>
+                <td><input type="submit" value="submit"></td>
+                <td><input type="submit" value="reset"></td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+
+</html>
